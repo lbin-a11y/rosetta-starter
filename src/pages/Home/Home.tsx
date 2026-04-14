@@ -1,6 +1,8 @@
+import { useState } from 'react'
 import { Box, Flex, Text, Button } from '@sqs/rosetta-primitives'
 import { Card, Divider, Badge } from '@sqs/rosetta-elements'
 import { Stack } from '@sqs/rosetta-elements'
+import { Dialog } from '@sqs/rosetta-compositions'
 import { LogoSquarespace, Sparkles, Code, Layout, ColorPalette } from '@sqs/rosetta-icons'
 
 const CATEGORIES = [
@@ -31,6 +33,8 @@ const CATEGORIES = [
 ]
 
 export default function Home() {
+  const [showPrimitivesDialog, setShowPrimitivesDialog] = useState(false)
+
   return (
     <Box bg="bg.base" minHeight="100vh">
       <Flex as="nav" alignItems="center" justifyContent="space-between" px={6} height={77} borderBottom="1px solid" borderColor="border.default">
@@ -68,7 +72,14 @@ export default function Home() {
             {CATEGORIES.map((category) => {
               const Icon = category.icon
               return (
-                <Card key={category.title} isHoverable px={5} py={4} sx={{ flex: '1 1 280px', maxWidth: '400px' }}>
+                <Card
+                  key={category.title}
+                  isHoverable
+                  px={5}
+                  py={4}
+                  sx={{ flex: '1 1 280px', maxWidth: '400px', cursor: category.title === 'Primitives' ? 'pointer' : undefined }}
+                  onClick={category.title === 'Primitives' ? () => setShowPrimitivesDialog(true) : undefined}
+                >
                   <Stack space={2}>
                     <Flex alignItems="center" justifyContent="space-between">
                       <Flex alignItems="center" gap={2}>
@@ -84,6 +95,30 @@ export default function Home() {
             })}
           </Flex>
         </Flex>
+
+        <Dialog.Transition>
+          {showPrimitivesDialog && (
+            <Dialog.Modal onRequestClose={() => setShowPrimitivesDialog(false)}>
+              <Dialog.Overlay
+                sx={{ backgroundColor: 'rgba(255, 255, 255, 0.6)', backdropFilter: 'blur(6px)' }}
+              />
+              <Dialog size="small">
+                <Dialog.Header>
+                  <Dialog.Header.Title m={0}>Primitives</Dialog.Header.Title>
+                  <Dialog.CloseButton onClick={() => setShowPrimitivesDialog(false)} />
+                </Dialog.Header>
+                <Dialog.Content>
+                  <Text.Body m={0} width="100%">
+                    Primitives content coming soon.
+                  </Text.Body>
+                </Dialog.Content>
+                <Dialog.Footer justifyContent="end">
+                  <Button.Primary onClick={() => setShowPrimitivesDialog(false)}>Done</Button.Primary>
+                </Dialog.Footer>
+              </Dialog>
+            </Dialog.Modal>
+          )}
+        </Dialog.Transition>
 
         <Divider />
 
