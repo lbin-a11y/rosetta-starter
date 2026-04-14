@@ -60,41 +60,41 @@ importers:
         specifier: ^10.0.3
         version: 10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))
       '@sqs/rosetta-compositions':
-        specifier: ^12.13.2
-        version: 12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-dashboard':
-        specifier: ^12.23.0
-        version: 12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-elements':
-        specifier: ^12.13.2
-        version: 12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-glyphs':
-        specifier: ^12.21.0
-        version: 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-icons':
-        specifier: ^12.21.0
-        version: 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-payment-icons':
-        specifier: ^12.17.0
-        version: 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-primitives':
-        specifier: ^12.13.2
-        version: 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-styled':
-        specifier: ^12.13.2
-        version: 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-styled-system':
-        specifier: ^12.17.0
-        version: 12.24.1(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/rosetta-themes':
-        specifier: ^12.13.2
-        version: 12.24.1
+        specifier: ^12.25.1
+        version: 12.25.1
       '@sqs/rosetta-tokens':
-        specifier: ^12.17.0
-        version: 12.24.1
+        specifier: ^12.25.1
+        version: 12.25.1
       '@sqs/rosetta-utilities':
-        specifier: ^12.17.0
-        version: 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^12.25.1
+        version: 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/transitions':
         specifier: ^1.3.0
         version: 1.3.0(react@19.2.5)
@@ -1618,8 +1618,8 @@ packages:
       react-native:
         optional: true
 
-  '@sqs/rosetta-compositions@12.24.1':
-    resolution: {integrity: sha512-+hVGqgpxGuHDSByCUVXROOVLDVCv7Ejb9Ow3/MlT1aZ3cZKyefOtBejI6N48Z+BfHAztlLkQZlC2sOFmmyqZXQ==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-compositions/-/@sqs/rosetta-compositions-12.24.1.tgz}
+  '@sqs/rosetta-compositions@12.25.1':
+    resolution: {integrity: sha512-lrnqRM/m/+xWGhF8LKpZwMdG/AN0+TH+h0ar+rGQJ3Yo/UgXUdfyjWYMFg+xb2q8fRkDMm6tTVExR7B7tDLWfw==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-compositions/-/@sqs/rosetta-compositions-12.25.1.tgz}
     peerDependencies:
       '@sqs/i18n-react': ^1.15.4
       moment: ^2.28.0
@@ -1627,14 +1627,14 @@ packages:
       react-dom: ^18
       react-native: ^0.75.0
 
-  '@sqs/rosetta-dashboard@12.24.1':
-    resolution: {integrity: sha512-PecCaY4+iETHYca2uhDLS+2QoE8OtRk4E3ZXFTcmUftsaxJyRCE10TEdHhvnWBBlMhslCAefXlZngAjTmMRWaQ==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-dashboard/-/@sqs/rosetta-dashboard-12.24.1.tgz}
+  '@sqs/rosetta-dashboard@12.25.1':
+    resolution: {integrity: sha512-Im90lRkWqAZNsqKU2xUu/KDzYHSnu+itKK5W5JsGPPAYQba7R4EH433dAXQYnRdCs7a47rSCccGHe2vzx3HkvA==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-dashboard/-/@sqs/rosetta-dashboard-12.25.1.tgz}
     peerDependencies:
       '@sqs/i18n-react': ^1.15.4
       react: ^18
 
-  '@sqs/rosetta-elements@12.24.1':
-    resolution: {integrity: sha512-3rlDuB0Q5m8Q8SLdQAkmvxwV+FRuSjcUoAJnvTQF8DhbHpCe9IcR7ylMNlftLLFyHl7jTRyr8hrsqFed/WMmow==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-elements/-/@sqs/rosetta-elements-12.24.1.tgz}
+  '@sqs/rosetta-elements@12.25.1':
+    resolution: {integrity: sha512-/Frrrn2JIzNEaxTtllb4zq4PIgtUIy+lGVJB+Jj00AwwG+wiFAUs87P0caIrcsYXu1eUqG9EoF+ZerRAirZvMw==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-elements/-/@sqs/rosetta-elements-12.25.1.tgz}
     peerDependencies:
       '@react-native-community/slider': ^4.5.0
       '@sqs/i18n-react': ^1.15.4
@@ -1651,8 +1651,8 @@ packages:
       react-native-svg:
         optional: true
 
-  '@sqs/rosetta-glyphs@12.24.1':
-    resolution: {integrity: sha512-7syJoHqf6ppvVZzhesqqKkKr+9XJCraPbSTf2H9VTu6kw2nIhvnnOyRjyyFPhG5+0bL2JtqlYlgP9g2RpkvDQg==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-glyphs/-/@sqs/rosetta-glyphs-12.24.1.tgz}
+  '@sqs/rosetta-glyphs@12.25.1':
+    resolution: {integrity: sha512-QZKHKt97rN+sfALn2jhkO2GVT10oDD00fYFMzzzSVnxUxvKfxjHHBNK91oKviiXWOqrVyFRqWtyp81d2dTxmyg==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-glyphs/-/@sqs/rosetta-glyphs-12.25.1.tgz}
     peerDependencies:
       react: ^18
       react-native: ^0.75.0
@@ -1663,8 +1663,8 @@ packages:
       react-native-svg:
         optional: true
 
-  '@sqs/rosetta-icons@12.24.1':
-    resolution: {integrity: sha512-i5D9aqdnSuWYe7guuLfxiXhnm5/YQHRjkVuhuvrNLweZwcrvZWR2AecCKthso0EHZPo4lEHXcaW07k0VuG7sDw==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-icons/-/@sqs/rosetta-icons-12.24.1.tgz}
+  '@sqs/rosetta-icons@12.25.1':
+    resolution: {integrity: sha512-FH8dNNz6t6rBYi1z3siqq1gjYlL8+hl9lzmg8NTg2//O0AfXXrt10si2a7uWCk6JDHWgTMpNh2guVmWOe2J5lw==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-icons/-/@sqs/rosetta-icons-12.25.1.tgz}
     peerDependencies:
       react: ^18
       react-native: ^0.75.0
@@ -1675,8 +1675,8 @@ packages:
       react-native-svg:
         optional: true
 
-  '@sqs/rosetta-payment-icons@12.24.1':
-    resolution: {integrity: sha512-X8ArSDwKfXL5HKvgBExlls2LSFAvsXzQum7uO5ePOfANLodcKA/k2OpJiVpOLGu7nGXhLFbaQ8CKto5n8KBEUw==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-payment-icons/-/@sqs/rosetta-payment-icons-12.24.1.tgz}
+  '@sqs/rosetta-payment-icons@12.25.1':
+    resolution: {integrity: sha512-cbkHKWvL/XZ8x0QtqPB+Ajxi7dj+xNG/ihlshVa1o+z/AJ1F59J+dXznfKNoODDa/+6kug4u2Xs0Z415HREDjQ==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-payment-icons/-/@sqs/rosetta-payment-icons-12.25.1.tgz}
     peerDependencies:
       react: ^18
       react-native: ^0.75.0
@@ -1687,20 +1687,20 @@ packages:
       react-native-svg:
         optional: true
 
-  '@sqs/rosetta-primitives@12.24.1':
-    resolution: {integrity: sha512-buK00u8YL/MXBjMaXI/RG63BVG8ozj4k9LnNUnDgeFt0HGN5HKqJCYO9dlXR2WbNvxsXWUzgbkJuLePj8RLTaw==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-primitives/-/@sqs/rosetta-primitives-12.24.1.tgz}
+  '@sqs/rosetta-primitives@12.25.1':
+    resolution: {integrity: sha512-ucY2xl5CxFCnHArLCsGwCVU+qNMcc5p+9q/qDRvvrn+IiJmyRgRvLOe2NJnVZ7XNk8/CisH2TpI+Dqy3bB2I4A==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-primitives/-/@sqs/rosetta-primitives-12.25.1.tgz}
     peerDependencies:
       react: ^18
       react-native: ^0.75.0
 
-  '@sqs/rosetta-styled-system@12.24.1':
-    resolution: {integrity: sha512-sqeUR6JYpZN4f9Ogyl7REvoZBUtrtoXI1YoMKfs2MHUqnaeuicfBpPF/Gke41dMlE07HR4FGCG0Ha2jFFmL//g==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-styled-system/-/@sqs/rosetta-styled-system-12.24.1.tgz}
+  '@sqs/rosetta-styled-system@12.25.1':
+    resolution: {integrity: sha512-02MCA+DKoVWuj+BWISHfcNpVK1GMvUANDpQ/qxsdTUtUGdTXiKGMF4KzSC0PFd8TnIDp+46OpwiPe6UzCyEZPg==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-styled-system/-/@sqs/rosetta-styled-system-12.25.1.tgz}
     peerDependencies:
       react: ^18
       react-native: ^0.75.0
 
-  '@sqs/rosetta-styled@12.24.1':
-    resolution: {integrity: sha512-WLKSMT5a9Sds5cBmVioewUD85lfY4a7TmfzIHtGwhTorNBU5wv7L3hzjP47tW0spi0cI6jpN+5QLv5BGlxZP9A==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-styled/-/@sqs/rosetta-styled-12.24.1.tgz}
+  '@sqs/rosetta-styled@12.25.1':
+    resolution: {integrity: sha512-gJOqZ3l7PK8CSaPsEulh3z6IIkqKJk9F/Zu5IqnnPvU1oVUIgNhxhr8Qb5RqOqXjEhGWNX6nLjPO4+XEg4P/Yg==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-styled/-/@sqs/rosetta-styled-12.25.1.tgz}
     peerDependencies:
       '@emotion/native': ^11.0.0
       react: ^18
@@ -1709,14 +1709,14 @@ packages:
       '@emotion/native':
         optional: true
 
-  '@sqs/rosetta-themes@12.24.1':
-    resolution: {integrity: sha512-0UW+Oi/eLt3p9COAUh3CMy5682CUYHj6sgwGok5WtQYPd3EwnUozuQWwODR49tKSFmPfFem4WXwociOAueX3jQ==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-themes/-/@sqs/rosetta-themes-12.24.1.tgz}
+  '@sqs/rosetta-themes@12.25.1':
+    resolution: {integrity: sha512-why0bCCc5E4McWN2D5dEJwhrv8WFGVZWJezWd0Px+fgIKx52lXF0u7AgNPzoSGl4MWPbx07VGJNtf7t/Ecw2zA==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-themes/-/@sqs/rosetta-themes-12.25.1.tgz}
 
-  '@sqs/rosetta-tokens@12.24.1':
-    resolution: {integrity: sha512-vkrvo83f45Jj1pPEbcuSmM4a6hr7po29XpO4VY/8NI3SyDmFHMU6sK379hfk/LnjQsXBF3Jelz4OUFk1f0mKLg==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-tokens/-/@sqs/rosetta-tokens-12.24.1.tgz}
+  '@sqs/rosetta-tokens@12.25.1':
+    resolution: {integrity: sha512-WALzFr+69ZGboO7IwJtO1pyTc+49RJ80Xhh/+R8nwj6quywaO8hfIXLhMw6GxwBsubJH16iOYzguwHRpgUOmAg==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-tokens/-/@sqs/rosetta-tokens-12.25.1.tgz}
 
-  '@sqs/rosetta-utilities@12.24.1':
-    resolution: {integrity: sha512-JzEoRdusaOg9JKf4VAva21DtuKvd9SrK71c2GbTAvAPKntTdq2MQGb9xzEXiyFmIbakmyZoT8NzbVbvOM+pqeA==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-utilities/-/@sqs/rosetta-utilities-12.24.1.tgz}
+  '@sqs/rosetta-utilities@12.25.1':
+    resolution: {integrity: sha512-fItEfbpsnYPoVaQCWeaczx8G9cTV84j6DuWJB3jn7C9gGSwalqbtJ43WrxgoiwNruhrmX/S0cJ2tj6VAhOeJyQ==, tarball: https://artifactory.squarespace.net/artifactory/api/npm/npm-all/@sqs/rosetta-utilities/-/@sqs/rosetta-utilities-12.25.1.tgz}
     peerDependencies:
       '@react-native-clipboard/clipboard': ^1.14.2
       '@sqs/network': ^10.0.1
@@ -5737,7 +5737,7 @@ snapshots:
     transitivePeerDependencies:
       - debug
 
-  '@sqs/rosetta-compositions@12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-compositions@12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@codemirror/autocomplete': 6.20.1
       '@codemirror/commands': 6.10.3
@@ -5753,13 +5753,13 @@ snapshots:
       '@floating-ui/react': 0.27.19(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@lezer/highlight': 1.2.3
       '@sqs/i18n-react': 1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-elements': 12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-glyphs': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-icons': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-primitives': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-themes': 12.24.1
-      '@sqs/rosetta-utilities': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-elements': 12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-glyphs': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-icons': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-primitives': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-themes': 12.25.1
+      '@sqs/rosetta-utilities': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/transitions': 1.3.0(react@19.2.5)
       '@sqs/utils': 4.13.0
       '@tanstack/react-table': 8.21.3(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
@@ -5793,18 +5793,18 @@ snapshots:
       - react-native-svg
       - supports-color
 
-  '@sqs/rosetta-dashboard@12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-dashboard@12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@sqs/i18n-react': 1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/image': 0.18.0(react@19.2.5)
-      '@sqs/rosetta-compositions': 12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-elements': 12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-glyphs': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-icons': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-primitives': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-themes': 12.24.1
-      '@sqs/rosetta-utilities': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-compositions': 12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(moment@2.30.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-elements': 12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-glyphs': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-icons': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-primitives': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-themes': 12.25.1
+      '@sqs/rosetta-utilities': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/static-images-design-platform': 1.1.0
       react: 19.2.5
       uuid: 9.0.1
@@ -5824,17 +5824,17 @@ snapshots:
       - react-native-svg
       - supports-color
 
-  '@sqs/rosetta-elements@12.24.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-elements@12.25.1(@emotion/is-prop-valid@1.4.0)(@sqs/i18n-react@1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(big.js@7.0.1)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@internationalized/date': 3.12.0
       '@react-stately/datepicker': 3.16.1(react@19.2.5)
       '@sqs/i18n-react': 1.16.0(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-glyphs': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-icons': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-primitives': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-themes': 12.24.1
-      '@sqs/rosetta-utilities': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-glyphs': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-icons': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-primitives': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-themes': 12.25.1
+      '@sqs/rosetta-utilities': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@sqs/utils': 4.13.0
       '@types/react-transition-group': 4.4.12(@types/react@19.2.14)
       aria-hidden: 1.2.6
@@ -5862,9 +5862,9 @@ snapshots:
       - react-native-get-random-values
       - supports-color
 
-  '@sqs/rosetta-glyphs@12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-glyphs@12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       core-js: 3.49.0
       react: 19.2.5
     optionalDependencies:
@@ -5879,9 +5879,9 @@ snapshots:
       - react-native-get-random-values
       - supports-color
 
-  '@sqs/rosetta-icons@12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-icons@12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       react: 19.2.5
     optionalDependencies:
       react-native: 0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)
@@ -5895,9 +5895,9 @@ snapshots:
       - react-native-get-random-values
       - supports-color
 
-  '@sqs/rosetta-payment-icons@12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-payment-icons@12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       react: 19.2.5
     optionalDependencies:
       react-native: 0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)
@@ -5911,12 +5911,12 @@ snapshots:
       - react-native-get-random-values
       - supports-color
 
-  '@sqs/rosetta-primitives@12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-primitives@12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@reach/observe-rect': 1.2.0
-      '@sqs/rosetta-styled': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-themes': 12.24.1
-      '@sqs/rosetta-utilities': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-themes': 12.25.1
+      '@sqs/rosetta-utilities': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@types/react-transition-group': 4.4.12(@types/react@19.2.14)
       classnames: 2.5.1
       lodash: 4.18.1
@@ -5933,22 +5933,22 @@ snapshots:
       - react-native-get-random-values
       - supports-color
 
-  '@sqs/rosetta-styled-system@12.24.1(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-styled-system@12.25.1(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@emotion/is-prop-valid': 1.4.0
       '@emotion/memoize': 0.9.0
       react: 19.2.5
       react-native: 0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)
 
-  '@sqs/rosetta-styled@12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-styled@12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@emotion/is-prop-valid': 1.4.0
       '@emotion/react': 11.14.0(@types/react@19.2.14)(react@19.2.5)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react@19.2.5)
-      '@sqs/rosetta-styled-system': 12.24.1(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
-      '@sqs/rosetta-themes': 12.24.1
-      '@sqs/rosetta-tokens': 12.24.1
-      '@sqs/rosetta-utilities': 12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-styled-system': 12.25.1(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@sqs/rosetta-themes': 12.25.1
+      '@sqs/rosetta-tokens': 12.25.1
+      '@sqs/rosetta-utilities': 12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       csstype: 3.2.3
       lodash: 4.18.1
       react: 19.2.5
@@ -5962,20 +5962,20 @@ snapshots:
       - react-native-get-random-values
       - supports-color
 
-  '@sqs/rosetta-themes@12.24.1':
+  '@sqs/rosetta-themes@12.25.1':
     dependencies:
       lodash: 4.18.1
 
-  '@sqs/rosetta-tokens@12.24.1':
+  '@sqs/rosetta-tokens@12.25.1':
     dependencies:
-      '@sqs/rosetta-themes': 12.24.1
+      '@sqs/rosetta-themes': 12.25.1
 
-  '@sqs/rosetta-utilities@12.24.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@sqs/rosetta-utilities@12.25.1(@sqs/network@10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5)))(react-dom@19.2.5(react@19.2.5))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@juggle/resize-observer': 3.4.0
       '@popperjs/core': 2.11.8
       '@sqs/network': 10.0.3(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.5))
-      '@sqs/rosetta-tokens': 12.24.1
+      '@sqs/rosetta-tokens': 12.25.1
       '@sqs/utils': 4.13.0
       '@types/google.maps': 3.58.1
       axios: 1.15.0
