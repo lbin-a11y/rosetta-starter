@@ -4,19 +4,20 @@ This template provides a starter sandbox for prototyping with Rosetta.
 
 ## Getting started
 
-Start with [John's Developer Environment](https://docs.google.com/document/d/1u6XShzkta7SEZ7qKc7yHA0ODuirQ86tOxKmac5MeVGE/edit?usp=sharing) setup guide.
+Start with [the PDI Developer Environment](https://docs.google.com/document/d/1u6XShzkta7SEZ7qKc7yHA0ODuirQ86tOxKmac5MeVGE/edit?usp=sharing) setup guide.
 
-If you haven't done this, DM me (cchen) on Slack.
+If you haven't done this, DM cchen or jmeguerian on Slack.
 
-### Other tools
+### AI coding tools
+For a comprehensive refrence see the [PDI Hack Week Guide to Desiging with AI](https://docs.google.com/document/d/1DdsiVqNVKL3Rdi_jOe1Gl3lEkWAydwe2n7AQhLogiSs/edit?usp=sharing)
 
 **Cursor**
 
-Go to [Cursor](https://cursor.com/) and install the app. You have access to Cursor. If you don't, file a ticket with IT.
+Go to [Cursor](https://cursor.com/) and install the app. Everyone in PDE should have access to Cursor. If you don't, file a ticket with IT.
 
 **Claude Code**
 
-Enter from the Okta dashboard.
+Download the desktop app or Terminal CLI, log in via Okta.
 
 **Ghostty** (NOT required)
 
